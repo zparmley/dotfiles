@@ -1,9 +1,13 @@
 -- sweet sweet macchiato
-vim.cmd.colorscheme("catppuccin-macchiato")
+-- vim.cmd.colorscheme("catppuccin-macchiato")
+vim.cmd.colorscheme("eldritch")
 
 -- Line numbers, absolute
 vim.opt.nu = true
 vim.opt.relativenumber = false
+
+-- Longer lines
+vim.opt.textwidth = 120
 
 -- tabs
 vim.opt.tabstop = 4
@@ -18,6 +22,9 @@ vim.opt.whichwrap = "b,s,h,l,<,>,~,[,]"
 -- no visibility wraps
 vim.opt.wrap = false
 
+-- search
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
 vim.opt.incsearch = true
 
 -- 24 bits of love
