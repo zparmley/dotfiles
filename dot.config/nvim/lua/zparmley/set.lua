@@ -1,5 +1,4 @@
 -- sweet sweet macchiato
--- vim.cmd.colorscheme("catppuccin-macchiato")
 vim.cmd.colorscheme("eldritch")
 
 -- Line numbers, absolute
