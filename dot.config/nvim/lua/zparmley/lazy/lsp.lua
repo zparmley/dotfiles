@@ -32,7 +32,6 @@ return {
     require('mason-lspconfig').setup({
       ensure_installed = {
         'lua_ls',
-        'ruff',
         'basedpyright',
       },
       handlers = {
@@ -53,12 +52,14 @@ return {
                   globals = { 'vim', 'love' },
                 },
                 workspace = {
-                  library = {
-                    vim.env.VIMRUNTIME,
-                  }
-                }
-              }
-            }
+                  library = vim.api.nvim_get_runtime_file('lua', true),
+                    -- vim.env.VIMRUNTIME,
+                },
+                telemetry = {
+                  enable = false,
+                },
+              },
+            },
           })
         end
       }

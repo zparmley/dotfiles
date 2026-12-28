@@ -1,16 +1,9 @@
 return {
   "nvim-treesitter/nvim-treesitter",
+  lazy=false,
+  branch='main',
   build = ":TSUpdate",
-  config = function()
-    local configs = require("nvim-treesitter.config")
-
-    configs.setup({
-      ensure_installed = {
-        'c', 'lua', 'vim', 'vimdoc', 'elixir', 'javascript', 'html', 'python', 'typescript', 'help'
-      },
-      sync_install = false,
-      highlight = { enable = true },
-      indent = { enable = true },
-    })
+  init = function()
+     require("nvim-treesitter").install({ 'python', 'javascript', 'typescript', 'jsx', 'tsx', 'go', 'rust', 'html', 'css', 'lua', 'vim', 'html' })
   end
 }
